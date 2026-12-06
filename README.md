@@ -1,5 +1,9 @@
 # Tiny Checkers
 
+[![make.fun bounty](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/laviemphaikhong-dot/tiny-checkers/rank.svg)
+![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/laviemphaikhong-dot/tiny-checkers/reward.svg)
+
 A checkers engine for the make.fun bounty
 [tiny-checkers-01-run-20261201](https://make.fun/bounty/tiny-checkers-01-run-20261201).
 
